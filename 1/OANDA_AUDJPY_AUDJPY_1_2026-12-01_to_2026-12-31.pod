@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "AUD_JPY",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_AUDJPY_AUDJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_AUDJPY_AUDJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 996,
+  "first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 105.561,
+    "high": 105.569,
+    "low": 105.543,
+    "close": 105.555,
+    "volume": 281
+  },
+  "last_candle": {
+    "time": 1796142900,
+    "Time": "2026-12-01T16:35:00.000000000Z",
+    "open": 106.398,
+    "high": 106.42,
+    "low": 106.398,
+    "close": 106.414,
+    "volume": 205
+  },
+  "csv_file": "OANDA_AUDJPY_AUDJPY_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 996,
+  "csv_first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 105.561,
+    "high": 105.569,
+    "low": 105.543,
+    "close": 105.555,
+    "volume": 281
+  },
+  "csv_last_candle": {
+    "time": 1796142900,
+    "Time": "2026-12-01T16:35:00.000000000Z",
+    "open": 106.398,
+    "high": 106.42,
+    "low": 106.398,
+    "close": 106.414,
+    "volume": 205
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T16:36:59.000000000Z",
+  "generated_at": "2026-12-01T16:36:59.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T16:36:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
